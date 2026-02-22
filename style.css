@@ -1,0 +1,60 @@
+body {
+    font-family: sans-serif;
+}
+
+header {
+    background-color: white;
+    border: 5px solid blue;
+    padding: 10px;
+    color: MidnightBlue;
+}
+
+header a{
+     background-color: blue;
+     color: white;
+     text-decoration: none;
+     border-radius: 20px;
+}
+
+h1{
+     color: orange;
+     border: 5px solid blueviolet;
+     border-radius: 20px;
+     text-align:center;
+}
+
+footer{
+   background-color: pink; 
+   padding: 4px;
+}
+
+footer p{
+    background-color: white;
+}
+
+nav{
+      background-color: white;
+}
+
+nav a{
+      
+}
+
+select{
+    padding: 10px;
+    margin: 20px;
+    background-color: green;
+    color: white;
+    font-size: 20px;
+}
+
+  .spon{
+    background-color: #FF4900;
+    color: white;
+    border: 10px solid #FF4900;
+    border-radius: 10PX;
+  }
+
+  h2{
+    color: blue;
+  }
